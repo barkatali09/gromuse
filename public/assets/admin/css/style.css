@@ -1,0 +1,950 @@
+/* ==============================
+   Gromuse Admin Theme
+============================== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    background: #f6f8f2;
+
+    font-family:
+        'Segoe UI',
+        sans-serif;
+
+    color: #333;
+
+}
+
+
+
+
+/* Layout */
+
+.admin-wrapper {
+
+    display: flex;
+
+    min-height: 100vh;
+
+}
+
+
+
+/* ==============================
+ Sidebar
+============================== */
+
+
+.sidebar {
+
+    width: 260px;
+
+    background: #173b1d;
+
+    min-height: 100vh;
+
+    position: fixed;
+
+    left: 0;
+
+    top: 0;
+
+    padding: 25px 20px;
+
+}
+
+
+
+.sidebar .logo {
+
+    color: white;
+
+    font-size: 26px;
+
+    font-weight: 700;
+
+    margin-bottom: 35px;
+
+}
+
+.sidebar-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.sidebar-header .logo img {
+    max-height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+
+
+.sidebar ul {
+
+    list-style: none;
+
+    padding: 0;
+    margin-top: 28px;
+
+}
+
+
+
+.sidebar ul li {
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.sidebar ul li a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 15px;
+
+    color: #dcefd8;
+
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    transition: .3s;
+
+}
+
+
+
+
+
+.sidebar ul li a.active {
+
+    background: #4caf50;
+
+    color: white;
+
+}
+
+
+.sidebar ul li a.active i {
+
+    color: white;
+
+}
+
+
+.sidebar ul li a:hover {
+
+    background: #4caf50;
+
+    color: white;
+
+}
+
+
+
+
+
+/* Logout */
+
+.logout-btn {
+
+    width: 100%;
+
+    border: none;
+
+    background: #dc3545;
+
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+}
+
+
+
+
+/* ==============================
+ Content
+============================== */
+
+
+.admin-content {
+
+    margin-left: 260px;
+
+    width: calc(100% - 260px);
+
+}
+
+
+
+.dashboard-area {
+
+    padding: 30px;
+
+}
+
+
+
+/* ==============================
+ Navbar
+============================== */
+
+
+.admin-navbar {
+
+    height: 70px;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 30px;
+
+    box-shadow:
+        0 2px 10px rgba(0, 0, 0, .05);
+
+}
+
+
+
+/* Desktop */
+
+.sidebar {
+
+    width: 270px;
+
+    height: 100vh;
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    background: #173b1d;
+
+    z-index: 1050;
+
+    transition: .35s ease;
+
+}
+
+.admin-content {
+
+    margin-left: 270px;
+
+    min-height: 100vh;
+
+}
+
+
+
+/* Overlay */
+
+.sidebar-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, .45);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 1040;
+
+}
+
+
+
+/* Mobile */
+
+/* ===========================
+   Responsive Admin
+=========================== */
+
+@media (max-width:991px) {
+
+    .sidebar {
+
+        position: fixed;
+
+        top: 0;
+
+        left: -260px;
+
+        width: 260px;
+
+        height: 100vh;
+
+        transition: left .3s ease;
+
+    }
+
+    .sidebar.show {
+
+        left: 0;
+
+    }
+
+    .admin-content {
+
+        margin-left: 0;
+
+        width: 100%;
+
+    }
+
+    .admin-navbar {
+
+        padding: 0 20px;
+
+    }
+
+}
+
+
+/* Desktop */
+
+@media (min-width:992px) {
+
+    .sidebar-overlay {
+
+        display: none;
+
+    }
+
+}
+
+
+
+/* Toggle Button */
+
+.sidebar-toggle {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #4caf50;
+
+    color: white;
+
+    font-size: 18px;
+
+}
+
+
+
+/* ==============================
+ Cards
+============================== */
+
+
+.card {
+
+    border-radius: 18px !important;
+
+    border: none;
+
+}
+
+
+
+.card h2 {
+
+    font-weight: 700;
+
+    color: #173b1d;
+
+}
+
+
+
+
+/* Buttons */
+
+.btn-dark {
+
+    background: #173b1d;
+
+    border: none;
+
+}
+
+
+
+.btn-dark:hover {
+
+    background: #2e7d32;
+
+}
+
+
+
+
+/* Tables */
+
+
+.table {
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+}
+
+
+
+.table thead {
+
+    background: #173b1d;
+
+    color: white;
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+
+
+.admin-navbar {
+
+    height: 75px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 35px;
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+
+}
+
+
+
+.navbar-left h5 {
+
+    color: #173b1d;
+
+    font-weight: 700;
+
+}
+
+
+
+.navbar-right a {
+
+    color: #333;
+
+}
+
+
+
+.notification {
+
+    position: relative;
+
+    font-size: 20px;
+
+    color: #173b1d;
+
+}
+
+
+
+.notification span {
+
+    position: absolute;
+
+    top: -10px;
+
+    right: -10px;
+
+    background: #4caf50;
+
+    color: white;
+
+    font-size: 11px;
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    text-align: center;
+
+}
+
+
+
+.dropdown-toggle::after {
+
+    margin-left: 8px;
+
+}
+
+
+.notification-dropdown {
+    width: 340px;
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.notification-dropdown .dropdown-item {
+    white-space: normal;
+    padding: 12px 15px;
+}
+
+.notification-dropdown .dropdown-item:hover {
+    background: #f5f7fa;
+}
+
+.notification-dropdown small {
+    display: block;
+    margin-top: 4px;
+}
+
+
+
+
+
+.order-timeline {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 0;
+}
+
+.timeline-step {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 140px;
+
+    text-align: center;
+}
+
+.timeline-step .circle {
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: #dee2e6;
+
+    color: #6c757d;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 22px;
+
+    transition: .3s;
+}
+
+.timeline-step.active .circle {
+
+    background: #22c55e;
+
+    color: #fff;
+}
+
+.timeline-step p {
+
+    margin-top: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 0;
+}
+
+.timeline-line {
+
+    flex: 1;
+
+    height: 4px;
+
+    background: #dee2e6;
+
+    margin: 0 10px;
+
+    border-radius: 20px;
+}
+
+.timeline-line.active {
+
+    background: #22c55e;
+}
+
+
+
+
+
+.dashboard-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+    transition: .3s;
+
+}
+
+
+.dashboard-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+.dashboard-card h6 {
+
+    color: #777;
+
+    margin: 0;
+
+}
+
+
+
+.dashboard-card h2 {
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    margin: 5px 0;
+
+}
+
+
+
+.dashboard-card span {
+
+    font-size: 13px;
+
+    color: #999;
+
+}
+
+
+
+
+
+.icon-box {
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+}
+
+
+
+
+
+.product-icon {
+
+    background: #e8f5e9;
+
+    color: #43a047;
+
+}
+
+
+.category-icon {
+
+    background: #fff3e0;
+
+    color: #fb8c00;
+
+}
+
+
+.order-icon {
+
+    background: #e3f2fd;
+
+    color: #1976d2;
+
+}
+
+
+.customer-icon {
+
+    background: #fce4ec;
+
+    color: #d81b60;
+
+}
+
+
+
+
+
+
+.admin-panel {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+
+}
+
+
+
+.panel-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.panel-header a {
+
+    color: #4caf50;
+
+    text-decoration: none;
+
+}
+
+
+
+
+.quick-action {
+
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background: #f7faf5;
+
+    color: #333;
+
+    text-decoration: none;
+
+    margin-bottom: 12px;
+
+    transition: .3s;
+
+}
+
+
+
+.quick-action:hover {
+
+    background: #4caf50;
+
+    color: white;
+
+}
+
+
+.profile-card {
+
+    background: white;
+
+    padding: 40px 20px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+}
+
+
+
+.profile-avatar {
+
+    width: 100px;
+
+    height: 100px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #e8f5e9;
+
+    color: #4caf50;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+
+/* Admin Pagination */
+
+.pagination {
+    margin-bottom: 0;
+    gap: 6px;
+}
+
+
+.pagination .page-item .page-link {
+
+    border: none;
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    color: #5b4636;
+
+    background: #f8f5f1;
+
+    font-weight: 600;
+
+    transition: all .3s ease;
+
+}
+
+
+
+.pagination .page-item .page-link:hover {
+
+    background: #6b4f35;
+    color: white;
+
+}
+
+
+
+.pagination .page-item.active .page-link {
+
+    background: #6b4f35;
+
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(107, 79, 53, .3);
+
+}
+
+
+
+.pagination .page-item.disabled .page-link {
+
+    background: #f1ece6;
+
+    color: #aaa;
+
+}
+
+
+
+.pagination .page-link:focus {
+
+    box-shadow: none;
+
+}
